@@ -2,4 +2,5 @@
 ### # This is a clone of the website [Fully](https://www.fully.com/)!
 [Live Page!](placeholder)
 - [MVP](https://github.com/1071919wl/heighten_fullstack/wiki/MVP-list)
+- [Schema](https://github.com/1071919wl/heighten_fullstack/wiki/Schema)
 
