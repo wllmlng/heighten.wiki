@@ -75,12 +75,12 @@
       }
     },
 
-      ui: {
-        loading: true / false
-      },
-      errors: {
-        login: ["Incorrect email/password combination"]
-      },
+    ui: {
+      loading: true / false
+    },
+    errors: {
+      login: ["Incorrect email/password combination"]
+    },
     session: { currentUserId: 25 }
   }
 }    
