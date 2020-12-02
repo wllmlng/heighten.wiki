@@ -1,3 +1,5 @@
+Sample State
+
 {
   entities: {
     products: {
@@ -20,7 +22,6 @@
         description: 'Our Fully surge protector provides all the power you’ll need, while low-profile WireTamers keep everything neat and out of the way.'
       }
     },
-
     user: {
       11: {
         id: 11,
@@ -28,14 +29,13 @@
       },
       2: {
         id: 2,
-          email: "test2@gmail.com",
+        email: "test2@gmail.com",
       },
       9: {
         id: 9,
-          email: "test9@gmail.com",
+        email: "test9@gmail.com",
       }
     },  
-
     cart: {
       10: {
         buyer_id: 11,
@@ -53,7 +53,6 @@
         total_cost: 1050
       }
     },
-
     review: {
       10: {
         author_id: 11,
@@ -74,7 +73,6 @@
         comment: 'I like this.'
       }
     },
-
     ui: {
       loading: true / false
     },
@@ -83,4 +81,4 @@
     },
     session: { currentUserId: 25 }
   }
-}    
+}
