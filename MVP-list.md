@@ -2,22 +2,25 @@ heighten is a clone of the website, https://www.fully.com/. This is a e-commerce
 
 ### 1. Hosting on Heroku
 
-### 2. New account creation, login, and guest/demo login
+### 2. New account creation, login, and guest/demo login (AUTH)
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (making purchases)
 
 ### 3. Navigation page 
-Separate pages for specific products (desks, tables, etc)
+* Separate index page for specific products (desks, tables, etc).
+* User can filter by price.
 
 ### 4. Search Bar
-* Users will be able to search up specific products
+* Users will be able to search up specific products by product title.
+* Clicking on a item will direct to show page.
 
 ### 5. View Shopping Cart
-* Logged in users can add products to their cart
+* Logged in users can add products to their cart (unique and private)
 * Users can view/edit their cart
 * Logged in users can checkout
-* The cart has previously purchased items if the user is logged in.
+* Persists across sessions
+* Shopping users can view their order history
 
 ### 6. Review/Comments
 * Logged in users can leave reviews of the product
