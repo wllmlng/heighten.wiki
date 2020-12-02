@@ -1,5 +1,5 @@
 Sample State
-
+```
 {
   entities: {
     products: {
@@ -82,3 +82,4 @@ Sample State
     session: { currentUserId: 25 }
   }
 }
+```
