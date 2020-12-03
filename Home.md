@@ -4,6 +4,6 @@
 - [MVP](https://github.com/1071919wl/heighten_fullstack/wiki/MVP-list)
 - [Schema](https://github.com/1071919wl/heighten_fullstack/wiki/Schema)
 - [Sample State](https://github.com/1071919wl/heighten_fullstack/wiki/Sample-State)
-- [Frontend Routes](https://github.com/1071919wl/heighten_fullstack/wiki/Sample-State)
+- [Frontend Routes](https://github.com/1071919wl/heighten_fullstack/wiki/Frontend-Routes)
 - [Backend Routes](https://github.com/1071919wl/heighten_fullstack/wiki/Sample-State)
 
