@@ -8,12 +8,12 @@ heighten is a clone of the website, https://www.fully.com/. This is a e-commerce
 - Users can't use certain features without logging in (making purchases)
 
 ### 3. Navigation page (2 days)
-* Separate index page for specific products (desks, tables, etc).
-* User can filter by price.
+* Separate index page for specific products (desks, tables, etc)
+* User can filter by price
 
 ### 4. Search Bar (2 days)
-* Users will be able to search up specific products by product title.
-* Clicking on a item will direct to show page.
+* Users will be able to search up specific products by product title
+* Clicking on a item will direct to show page
 
 ### 5. View Shopping Cart (2 days)
 * Logged in users can add products to their cart (unique and private)
@@ -24,6 +24,6 @@ heighten is a clone of the website, https://www.fully.com/. This is a e-commerce
 
 ### 6. Review/Comments (2 days)
 * Logged in users can leave reviews of the product
-* The review will appear underneath the product being views
+* The review will appear underneath the product being viewed (show page)
 
 ### 7. A production READEME (0.5 days)
