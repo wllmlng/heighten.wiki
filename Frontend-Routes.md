@@ -8,7 +8,7 @@
   * ProductsIndex
 * `/products/:productId`
   * ProductShow
-  * Reviews
-  * Scores
+  * ReviewShow
+  * ScoreShow
 * `/cart/:userId`
   * CartShow
