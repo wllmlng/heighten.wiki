@@ -1,14 +1,14 @@
-* /
+* `/`
 * * Splash
-* /login
+* `/login`
 * * SessionForm
-* /signup
+* `/signup`
 * * SessionForm
-* /collections by type (/desks, /chairs, /accessories)  
+* `/collections` by type (`/desks`, `/chairs`, `/accessories`)  
 * * ProductsIndex
-* /products/:productId
+* `/products/:productId`
 ** ProductShow
 ** Reviews
 ** Scores
-* /cart/:userId
+* `/cart/:userId`
 ** CartShow
