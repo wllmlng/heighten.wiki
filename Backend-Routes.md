@@ -9,8 +9,8 @@
 ## session
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
-## categories
-* `GET /api/products` - returns list of products from a specific category
+## types
+* `GET /api/products` - returns list of products from a specific category based on the type_id
 ## products
 * `GET /api/products/:productId` - returns specific item, price, description (and review bottom of the page)
 ## cart
