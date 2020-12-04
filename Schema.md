@@ -15,15 +15,23 @@
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
-| `name`       | string    | not null              |
-| `type`       | string    | not null              |
+| `name`       | string    | not null, indexed     |
+| `type_id`    | integer   | not null, indexed     |
 | `description`| string    | not null              |
 | `price`      | integer   | not null              |
-| `created_at` | datetime  | not null              |
+| `created_at` | datetime  | not null, indexed     |
 | `updated_at` | datetime  | not null              |
 * index on `name`
-* index on `type`
 * index on `price`
+* index on `type_id` - this will be used to categorize product by type to render their index page
+
+# type
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `type`       | string    | not null              |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
 
 # cart
 | column name  | data type | details               |
