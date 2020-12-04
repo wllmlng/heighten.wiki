@@ -4,8 +4,8 @@
 # API Endpoints
 
 ## users
-* `GET /api/users/:id` - returns user information and purchase history
-* `POST /api/users/` - user signup 
+* `GET /api/users/:id` - returns user information and purchase history(show)
+* `POST /api/users/` - user sign up 
 ## session
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
