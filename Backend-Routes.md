@@ -5,6 +5,7 @@
 
 ## users
 * `GET /api/users/:id` - returns user information and purchase history
+* `POST /api/users/` - user signup 
 ## session
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
